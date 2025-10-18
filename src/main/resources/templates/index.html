@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>学習記録一覧</title>
+</head>
+<body>
+<a href="/new">新しい記録を追加</a>
+<table border="1">
+	<tr>
+		<th>ID</th>
+		<th>タイトル</th>
+		<th>内容</th>
+	</tr>
+	<tr th:each="log : ${logs}">
+		<td th:text="${log.id}"></td>
+		<td th:text="${log.title}"></td>
+		<td th:text="${log.content}"></td>
+	</tr>
+</table>
+</body>
+</html>

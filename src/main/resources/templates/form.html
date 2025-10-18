@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1>学習記録登録</h1>
+<form th:action="@{save}" method="post" th:object="${log}">
+	タイトル:<input type="text" th:field="{title}"/><br/>
+	内容	:<textarea th:field="*{content}"></textarea><br/>
+	<button type="submit">登録</button>
+</form>
+<a href="/">戻る</a>
+</body>
+</html>
